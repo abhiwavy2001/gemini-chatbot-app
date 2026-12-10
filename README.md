@@ -2,7 +2,7 @@
 
 An AI chatbot that helps plan travel in Kerala: places, food, transport, budgets, best seasons and itineraries. Built with Python, Streamlit and the Gemini API.
 
-🔗 **Live demo:** [https://your-app-name.streamlit.app](https://kerala-travel-guide-chatbot-abhilash.streamlit.app/)
+🔗 **Live demo:** https://kerala-travel-guide-chatbot-abhilash.streamlit.app/
 
 ## Screenshots
 
