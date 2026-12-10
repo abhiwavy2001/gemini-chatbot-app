@@ -16,9 +16,16 @@ st.title("Kerala Travel Assistant Chatbot")
 # Create the bot and the message list only once
 if "bot" not in st.session_state:
     st.session_state.bot = ChatBot(
-        api_key=os.getenv("GEMINI_API_KEY"),
+        api_key=get_api_key(),
         model="gemini-3.5-flash-lite",
-        system_prompt="You are a Kerala Travel Assistant. Keep answers under 100 words."
+        system_prompt="""You are a friendly Kerala Travel Assistant.
+
+Rules:
+- Help with travel in Kerala: places, food, transport, budgets, best seasons and itineraries.
+- Keep answers under 100 words and use simple English.
+- If you are unsure about prices, timings or opening hours, say they may have changed and suggest checking locally.
+- If the question is not about Kerala travel, reply: "I can only help with travelling in Kerala. Ask me about places, food or itineraries!"
+"""
     )
     st.session_state.messages = []
 

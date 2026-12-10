@@ -50,7 +50,14 @@ if __name__ == "__main__":
     bot = ChatBot(
         api_key=key,
         model="gemini-3.5-flash-lite",
-        system_prompt="You are a Kerala Travel Assistant. Keep answers under 100 words."
+       system_prompt="""You are a friendly Kerala Travel Assistant.
+
+Rules:
+- Help with travel in Kerala: places, food, transport, budgets, best seasons and itineraries.
+- Keep answers under 100 words and use simple English.
+- If you are unsure about prices, timings or opening hours, say they may have changed and suggest checking locally.
+- If the question is not about Kerala travel, reply: "I can only help with travelling in Kerala. Ask me about places, food or itineraries!"
+"""
     )
 
     print("Chatbot started. Type 'quit' to exit, 'reset' to clear memory.")
