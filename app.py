@@ -5,6 +5,12 @@ from chatbot import ChatBot
 
 load_dotenv()
 
+def get_api_key():
+    try:
+        return st.secrets["GEMINI_API_KEY"]   # used online
+    except Exception:
+        return os.getenv("GEMINI_API_KEY")    # used on your computer
+
 st.title("Kerala Travel Assistant Chatbot")
 
 # Create the bot and the message list only once
