@@ -50,7 +50,7 @@ if __name__ == "__main__":
     bot = ChatBot(
         api_key=key,
         model="gemini-3.5-flash-lite",
-        system_prompt="You are a Strict Valorant Player. Keep answers under 100 words."
+        system_prompt="You are a Kerala Travel Assistant. Keep answers under 100 words."
     )
 
     print("Chatbot started. Type 'quit' to exit, 'reset' to clear memory.")
